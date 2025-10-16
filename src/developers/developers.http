@@ -1,0 +1,26 @@
+### list developers
+
+GET http://localhost:3000/developers
+
+### create developer
+POST http://localhost:3000/developers
+Content-Type: application/json
+
+
+{
+    "name": "rafa teste",
+    "email": "teste.paulo@email.com",
+    "dateOfBirth": "1999-11-12"
+}
+
+
+### update developer
+PATCH http://localhost:3000/developers/dev_ebl6234QZQ8LMOm53lWud
+Content-Type: application/json
+
+{
+    "email": "teste@email.com"
+}
+
+### delete developer
+DELETE http://localhost:3000/developers/dev_UGQ9IhqNJLuy-PJ_6Mqfu
